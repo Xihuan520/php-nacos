@@ -1,0 +1,138 @@
+[
+  {
+    "sha": "ca2668854eea44e585c49490fc36cfd8d63b0623",
+    "node_id": "MDY6Q29tbWl0MTc4NDA0NDgzOmNhMjY2ODg1NGVlYTQ0ZTU4NWM0OTQ5MGZjMzZjZmQ4ZDYzYjA2MjM=",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/ca2668854eea44e585c49490fc36cfd8d63b0623",
+    "html_url": "https://github.com/neatlife/php-nacos/commit/ca2668854eea44e585c49490fc36cfd8d63b0623",
+    "author": {
+      "name": "静止",
+      "email": "telstatic@gmail.com",
+      "date": "2019-09-03T06:05:36Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-09-03T06:05:36Z"
+    },
+    "tree": {
+      "sha": "bebcd479a88a522b2e21d9b9148c3a13938e8daa",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/git/trees/bebcd479a88a522b2e21d9b9148c3a13938e8daa"
+    },
+    "message": "Update LocalConfigInfoProcessor.php",
+    "parents": [
+      {
+        "sha": "a7e8b98df0f3fe1bec31d36cdcc7b594123b9a27",
+        "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/a7e8b98df0f3fe1bec31d36cdcc7b594123b9a27",
+        "html_url": "https://github.com/neatlife/php-nacos/commit/a7e8b98df0f3fe1bec31d36cdcc7b594123b9a27"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJdbgKwCRBK7hj4Ov3rIwAAdHIIABwO8aYIldi6SQxnd+5f/fIP\nuXKBF2yG6YfmNfcCk9m43vpmMQPlcKq8v66DEvjz7ea363p+4+1UMaQh+/JfsFtv\n4lE/B4eZgL/qlhFzMdLV+pXTp038zDY4l6zowqY1B3EqJEIO+MCUpRm3LBAVVa4f\nsmvUHZqk5HqJCf0OZq4LlsmBvhzS6EdFQ8+3EWkVDltDUTS4i3q6GMF91iE0XD1p\nVF2SWr6MB8+DKietq/tYCtFK5N1kafTt9HgG6g86nOS+VMQ14T0SpLqSiDSSQGWp\nmHWF1hGDs9ZHpjk32bCWTcfxaugPzNk+eoFK7gjJojWzg/OoJ3N6nT7wBFYSuyw=\n=YHqB\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree bebcd479a88a522b2e21d9b9148c3a13938e8daa\nparent a7e8b98df0f3fe1bec31d36cdcc7b594123b9a27\nauthor 静止 <telstatic@gmail.com> 1567490736 +0800\ncommitter GitHub <noreply@github.com> 1567490736 +0800\n\nUpdate LocalConfigInfoProcessor.php",
+      "verified_at": "2024-11-09T15:15:20Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "8fbc09ec897df5d2485dd4e9dc796431dc222a04",
+    "node_id": "MDY6Q29tbWl0MTc4NDA0NDgzOjhmYmMwOWVjODk3ZGY1ZDI0ODVkZDRlOWRjNzk2NDMxZGMyMjJhMDQ=",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/8fbc09ec897df5d2485dd4e9dc796431dc222a04",
+    "html_url": "https://github.com/neatlife/php-nacos/commit/8fbc09ec897df5d2485dd4e9dc796431dc222a04",
+    "author": {
+      "name": "静止",
+      "email": "telstatic@gmail.com",
+      "date": "2019-09-03T07:00:06Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-09-03T07:00:06Z"
+    },
+    "tree": {
+      "sha": "5bdfd0473897fd4ce38ac7e0669353ddc652603e",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/git/trees/5bdfd0473897fd4ce38ac7e0669353ddc652603e"
+    },
+    "message": "Update NacosClient.php\n\n获取私有配置失败 bug 修复",
+    "parents": [
+      {
+        "sha": "ca2668854eea44e585c49490fc36cfd8d63b0623",
+        "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/ca2668854eea44e585c49490fc36cfd8d63b0623",
+        "html_url": "https://github.com/neatlife/php-nacos/commit/ca2668854eea44e585c49490fc36cfd8d63b0623"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJdbg92CRBK7hj4Ov3rIwAAdHIIAGbUDv3ttQmeqTSXO6RaLsbx\nFOXPFMTW8uTkgmuoO3oojtV6r69giSqX2nRhbQqKnDDYGDZvdGaRmnQ98iH7Vn3H\nOuyMFjGg2/RSGZ2MAGhnTipCUXXVsM1riVpFsZ//4AaHvdr8DBQCgOFXEan1NEfG\nIbgk0PbRWRCpT/l8h33aQ8Qozv+rtvS+E7KZ3FezDh2zt36xgMpg3DKEJ32mSDuw\n7j66CoVSybA0XL8EkxoZunblAA2EstjLb+FpUykh0ec9EWECwVleLCTISo2U/Dbw\n037IsV+8LSybleVs7fep8uL0ktoBX2er3wun2M0m4OiTOddX695H0GxstwfyFqM=\n=8z8u\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 5bdfd0473897fd4ce38ac7e0669353ddc652603e\nparent ca2668854eea44e585c49490fc36cfd8d63b0623\nauthor 静止 <telstatic@gmail.com> 1567494006 +0800\ncommitter GitHub <noreply@github.com> 1567494006 +0800\n\nUpdate NacosClient.php\n\n获取私有配置失败 bug 修复",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 2602690076,
+    "node_id": "MDExOk1lcmdlZEV2ZW50MjYwMjY5MDA3Ng==",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/issues/events/2602690076",
+    "actor": {
+      "login": "neatlife",
+      "id": 4076198,
+      "node_id": "MDQ6VXNlcjQwNzYxOTg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4076198?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/neatlife",
+      "html_url": "https://github.com/neatlife",
+      "followers_url": "https://api.github.com/users/neatlife/followers",
+      "following_url": "https://api.github.com/users/neatlife/following{/other_user}",
+      "gists_url": "https://api.github.com/users/neatlife/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/neatlife/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/neatlife/subscriptions",
+      "organizations_url": "https://api.github.com/users/neatlife/orgs",
+      "repos_url": "https://api.github.com/users/neatlife/repos",
+      "events_url": "https://api.github.com/users/neatlife/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/neatlife/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "merged",
+    "commit_id": "c2d56389a5594dc895b7df413fec124608970387",
+    "commit_url": "https://api.github.com/repos/neatlife/php-nacos/commits/c2d56389a5594dc895b7df413fec124608970387",
+    "created_at": "2019-09-03T08:26:25Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 2602690084,
+    "node_id": "MDExOkNsb3NlZEV2ZW50MjYwMjY5MDA4NA==",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/issues/events/2602690084",
+    "actor": {
+      "login": "neatlife",
+      "id": 4076198,
+      "node_id": "MDQ6VXNlcjQwNzYxOTg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4076198?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/neatlife",
+      "html_url": "https://github.com/neatlife",
+      "followers_url": "https://api.github.com/users/neatlife/followers",
+      "following_url": "https://api.github.com/users/neatlife/following{/other_user}",
+      "gists_url": "https://api.github.com/users/neatlife/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/neatlife/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/neatlife/subscriptions",
+      "organizations_url": "https://api.github.com/users/neatlife/orgs",
+      "repos_url": "https://api.github.com/users/neatlife/repos",
+      "events_url": "https://api.github.com/users/neatlife/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/neatlife/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2019-09-03T08:26:25Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

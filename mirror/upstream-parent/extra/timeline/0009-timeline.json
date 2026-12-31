@@ -1,0 +1,74 @@
+[
+  {
+    "sha": "b744098841af543f1e67802b966d234914f339b9",
+    "node_id": "MDY6Q29tbWl0MTc4NDA0NDgzOmI3NDQwOTg4NDFhZjU0M2YxZTY3ODAyYjk2NmQyMzQ5MTRmMzM5Yjk=",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/b744098841af543f1e67802b966d234914f339b9",
+    "html_url": "https://github.com/neatlife/php-nacos/commit/b744098841af543f1e67802b966d234914f339b9",
+    "author": {
+      "name": "aoxiang0070",
+      "email": "62634154+aoxiang0070@users.noreply.github.com",
+      "date": "2020-09-09T07:58:22Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2020-09-09T07:58:22Z"
+    },
+    "tree": {
+      "sha": "48995ad6995c456ae3b0daaa186b8f27ddc157cf",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/git/trees/48995ad6995c456ae3b0daaa186b8f27ddc157cf"
+    },
+    "message": "Update Request.php\n\nfixed: 忽略这些属性，增加忽略自身项",
+    "parents": [
+      {
+        "sha": "f0e34878f24137d2f6c7af3626b01fcbea01a03a",
+        "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/f0e34878f24137d2f6c7af3626b01fcbea01a03a",
+        "html_url": "https://github.com/neatlife/php-nacos/commit/f0e34878f24137d2f6c7af3626b01fcbea01a03a"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJfWIseCRBK7hj4Ov3rIwAAdHIIAB9RDVp4xdtq8VV804+ASiK2\nsHUs1/XCqa/ad2JxQJ8D4RzHbeALLmG4N3wsVqXakgfT+hRMp6NR37mAOzVFxWzN\nrr2QfuCxUmJ9oLVvuCxTQ7eSBJlr81Zm1lXWl6WCAY3kyzbgd49bJt1iPR+/LSWe\nNjhDG7fc/OSucTbEu1oXiUgBT0ivKyM1GGs5p+QWxSkxpUS6H6tPkmQfolah0VIX\nVgUjFfJ1YvFMTle3a9nQetMwaU021GXIwbd+Vwc3Ox4914k5C7ijaDysj1XG5jFd\nTZT63GhJeBGz9/6/DzSBmFByQq/j89EWOnG5ybTHbzz/PzXvgKuJ76fU5bpgTkk=\n=bmIc\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 48995ad6995c456ae3b0daaa186b8f27ddc157cf\nparent f0e34878f24137d2f6c7af3626b01fcbea01a03a\nauthor aoxiang0070 <62634154+aoxiang0070@users.noreply.github.com> 1599638302 +0800\ncommitter GitHub <noreply@github.com> 1599638302 +0800\n\nUpdate Request.php\n\nfixed: 忽略这些属性，增加忽略自身项",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "43f8f0083fe25927dd5ead7a60a4b722615c3e87",
+    "node_id": "MDY6Q29tbWl0MTc4NDA0NDgzOjQzZjhmMDA4M2ZlMjU5MjdkZDVlYWQ3YTYwYTRiNzIyNjE1YzNlODc=",
+    "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/43f8f0083fe25927dd5ead7a60a4b722615c3e87",
+    "html_url": "https://github.com/neatlife/php-nacos/commit/43f8f0083fe25927dd5ead7a60a4b722615c3e87",
+    "author": {
+      "name": "aoxiang0070",
+      "email": "62634154+aoxiang0070@users.noreply.github.com",
+      "date": "2020-09-10T06:42:14Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2020-09-10T06:42:14Z"
+    },
+    "tree": {
+      "sha": "d91c05a98eeae786896b0d40129a9327acee51c9",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/git/trees/d91c05a98eeae786896b0d40129a9327acee51c9"
+    },
+    "message": "Update InstanceList.php\n\nfixed: 增加getName、setName",
+    "parents": [
+      {
+        "sha": "b744098841af543f1e67802b966d234914f339b9",
+        "url": "https://api.github.com/repos/neatlife/php-nacos/git/commits/b744098841af543f1e67802b966d234914f339b9",
+        "html_url": "https://github.com/neatlife/php-nacos/commit/b744098841af543f1e67802b966d234914f339b9"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJfWcrGCRBK7hj4Ov3rIwAAdHIIAKUDA16kth+pLSKkOEWfr+sv\nrPe7Xu3dneExgC075jdP7WN7RBluMtnMaTsQ4VNVHPGiSR8R7XCYZz9FEuMJSTMc\nTgWgL7aMTxI/Jv5DjNTQq571KD4DKd+IUQ+Ly/lgnoTpi/Q5rX5NLcr55o2GMIq1\noYM9KENQj5KBknzFikgEE6nZC92AxPKsUn2+dAkW95d3cYU+VZm6XtmgxX9E2Pke\nsBcjGpoO1gFzZawjYcK/KMS+c2SFMaB5OdBu83CmoeP+hEmjlCPg+RTJNmmGJsEu\nY5Y4fkqMZ13J+7u0p2lBGqhGkGCk/IMCiOiiIzgYJ0ZUIVmrCgxNp+7CMeS6Fdg=\n=5bPj\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree d91c05a98eeae786896b0d40129a9327acee51c9\nparent b744098841af543f1e67802b966d234914f339b9\nauthor aoxiang0070 <62634154+aoxiang0070@users.noreply.github.com> 1599720134 +0800\ncommitter GitHub <noreply@github.com> 1599720134 +0800\n\nUpdate InstanceList.php\n\nfixed: 增加getName、setName",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  }
+]

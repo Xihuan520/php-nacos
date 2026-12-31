@@ -1,0 +1,17 @@
+{
+  "commit_comments": 0,
+  "security_advisories": [],
+  "deployments": 0,
+  "environments": {
+    "total_count": 0,
+    "environments": []
+  },
+  "classic_projects": "REST /projects 返回 404；网页 /projects 显示 Open 0 / Closed 0（见 MIRROR.md 复核记录）",
+  "projects_v2": "GraphQL projectsV2 需 read:project scope；网页项目页已确认 Open 0 / Closed 0，实际无项目",
+  "packages": "REST /packages 404，上游未发布 Packages",
+  "wiki": "上游 .wiki.git 探测结果见 git_sync.sh 日志（存在则已同步，404 则无可迁内容）",
+  "discussions": {
+    "count": 0,
+    "note": "上游 has_discussions=false 时一般为 0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-31T17:57:36.703033+00:00",
+  "parent": "neatlife/php-nacos",
+  "parent_ref_count": 36,
+  "pull_ref_count": 16,
+  "tag_mismatches": {},
+  "pull_refs": [
+    "refs/pull/1/head",
+    "refs/pull/10/head",
+    "refs/pull/15/head",
+    "refs/pull/16/head",
+    "refs/pull/17/head",
+    "refs/pull/18/head",
+    "refs/pull/22/head",
+    "refs/pull/24/head",
+    "refs/pull/25/head",
+    "refs/pull/25/merge",
+    "refs/pull/26/head",
+    "refs/pull/26/merge",
+    "refs/pull/4/head",
+    "refs/pull/5/head",
+    "refs/pull/9/head",
+    "refs/pull/9/merge"
+  ]
+}

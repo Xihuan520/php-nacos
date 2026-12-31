@@ -1,0 +1,73 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 82984592546,
+      "run_id": 28034655066,
+      "workflow_name": "composer in /. for guzzlehttp/guzzle - Update #1431927079",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/neatlife/php-nacos/actions/runs/28034655066",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCqI8g88AAAATUkRkog",
+      "head_sha": "024c0bd67d84a82c7c2ebe5f390e8d8b16284ef9",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/actions/jobs/82984592546",
+      "html_url": "https://github.com/neatlife/php-nacos/actions/runs/28034655066/job/82984592546",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-06-23T14:48:43Z",
+      "started_at": "2026-06-23T14:48:46Z",
+      "completed_at": "2026-06-23T14:49:07Z",
+      "name": "Dependabot",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-06-23T14:48:47Z",
+          "completed_at": "2026-06-23T14:48:48Z"
+        },
+        {
+          "name": "Create job directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-06-23T14:48:48Z",
+          "completed_at": "2026-06-23T14:48:48Z"
+        },
+        {
+          "name": "Run Dependabot",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 3,
+          "started_at": "2026-06-23T14:48:48Z",
+          "completed_at": "2026-06-23T14:49:05Z"
+        },
+        {
+          "name": "Post Run Dependabot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-06-23T14:49:05Z",
+          "completed_at": "2026-06-23T14:49:05Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-06-23T14:49:05Z",
+          "completed_at": "2026-06-23T14:49:05Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/neatlife/php-nacos/check-runs/82984592546",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000003,
+      "runner_name": "GitHub Actions 1000000003",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

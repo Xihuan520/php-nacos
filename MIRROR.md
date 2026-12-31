@@ -83,3 +83,13 @@ git bundle verify php-nacos-all-refs-*.bundle
 ## 7. 说明
 
 本归档仅用于开源项目备份、审计和离线恢复；源代码、许可证和版权归原作者所有。脚本不执行 `git push --force`、`git push --mirror`、`git prune`、Release 资产删除或旧文件清理。若上游内容已被删除、附件签名过期或 Actions 日志超过保留期，会保留 HTTP 状态与错误信息，不伪造文件。
+
+## 8. 父仓库补充归档（后续补齐）
+
+`bufanyun/php-nacos` 是 `neatlife/php-nacos` 的 fork，且 fork 自身 Issue/PR 为 0。后续已补齐原始父仓库的 18 个 Issue、13 个 PR、评论/评审/附件、时间线、Fork、Actions 元数据、16 个 PR 引用分支、父仓库 bundle、标签源码包和 Composer 分发包。
+
+详细清单、特殊情况和新增 Release 资产见：
+
+- [`mirror/PARENT-ADDENDUM-20270101.md`](mirror/PARENT-ADDENDUM-20270101.md)
+- [`mirror/upstream-parent/MIRROR.md`](mirror/upstream-parent/MIRROR.md)
+- 归档 Release：<https://github.com/Xihuan520/php-nacos/releases/tag/archive-20270101-015453>

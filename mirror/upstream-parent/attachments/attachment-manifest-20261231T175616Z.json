@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-31T17:56:23.196909+00:00",
+  "upstream": "bufanyun/php-nacos",
+  "scanned_text_files": 113,
+  "remote_urls": 7,
+  "remote_ok": 7,
+  "remote_failed": 0,
+  "local_media": 2,
+  "local_failed": 0,
+  "remote": [
+    {
+      "url": "https://avatars.githubusercontent.com/u/17122751?v=4",
+      "sources": [
+        "README.md"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-df77353493ad.jpg",
+      "sha256": "27140696365a5f98dda4d077ac7aa4872b397f5a8cf9bfe8a986a9aab467548f",
+      "size": 18410,
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/1926185?v=4",
+      "sources": [
+        "README.md"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-756ee8648a13.png",
+      "sha256": "00ecc785e7ca22694e9b00c6804a5efe004e31cd364f65cd8c8eb08c5089b451",
+      "size": 3296,
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://avatars0.githubusercontent.com/u/4350262?s=88&v=4",
+      "sources": [
+        "README.md"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-f20d5649e5ab.jpg",
+      "sha256": "632855964a1a5de270013fc799a8a25f131f89a9847f9de8de8212086ddf9cfe",
+      "size": 3049,
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://avatars3.githubusercontent.com/u/12997869?s=88&v=4",
+      "sources": [
+        "README.md"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-39aa8aebf020.jpg",
+      "sha256": "4d8d2cf306a935b18c165149a8581c6d6250bad13dba5fd920c60d34d2da3c63",
+      "size": 1500,
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://avatars3.githubusercontent.com/u/18006395?s=88&v=4",
+      "sources": [
+        "README.md"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-33f509a26ed8.png",
+      "sha256": "0f7cf5cf78a0a5305ed8cd5c90eb192b7f7ce758843adc09f627faf0d313e978",
+      "size": 12463,
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://user-images.githubusercontent.com/12826232/139842201-a7a6f67f-82dd-49dc-b17d-87aade8e6ff2.png",
+      "sources": [
+        "mirror/issues/0020-issue.json"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-6ef1dd2304cb.png",
+      "sha256": "9259b9bd8dbaae69be10228336b89dec3198267895b15edb34f5ae55ea6019f9",
+      "size": 20902,
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://user-images.githubusercontent.com/12826232/139842299-a5cfc8dc-bc5d-4d4d-bf4d-16d60da53999.png",
+      "sources": [
+        "mirror/issues/0020-issue.json"
+      ],
+      "kind": "remote",
+      "local_path": "mirror/attachments/remote-4163c22957a5.png",
+      "sha256": "27d9b65ac450d598e065b7198abb72abd161b2843a8d59e9932796405b5f72da",
+      "size": 104716,
+      "status": 200,
+      "content_type": "image/png"
+    }
+  ],
+  "local": [
+    {
+      "source_path": "docs/img/nacos-mug-1.jpg",
+      "local_path": "mirror/attachments/local/51a7206094444c9b.jpg",
+      "sha256": "51a7206094444c9b517a385f9218b7ba76d75273e9051493ebb44d0808d34ad9",
+      "size": 206442,
+      "status": "cached"
+    },
+    {
+      "source_path": "docs/img/nacos-mug-2.jpg",
+      "local_path": "mirror/attachments/local/24739b7e4e5eb81e.jpg",
+      "sha256": "24739b7e4e5eb81ed1bbc3a3346177a0b4e68245bea61c535bf61a21e11ae46b",
+      "size": 209220,
+      "status": "cached"
+    }
+  ]
+}

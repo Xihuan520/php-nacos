@@ -1,0 +1,17 @@
+{
+  "total_count": 1,
+  "workflows": [
+    {
+      "id": 227768344,
+      "node_id": "W_kwDOCqI8g84Nk3gY",
+      "name": "Dependabot Updates",
+      "path": "dynamic/dependabot/dependabot-updates",
+      "state": "active",
+      "created_at": "2026-01-28T10:25:35.000+08:00",
+      "updated_at": "2026-01-28T10:25:35.000+08:00",
+      "url": "https://api.github.com/repos/neatlife/php-nacos/actions/workflows/227768344",
+      "html_url": "https://github.com/neatlife/php-nacos/actions/workflows/dependabot/dependabot-updates",
+      "badge_url": "https://github.com/neatlife/php-nacos/actions/workflows/dependabot/dependabot-updates/badge.svg"
+    }
+  ]
+}
