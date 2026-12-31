@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://api.github.com/repos/bufanyun/php-nacos/releases/68409204/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "mirror/metadata/releases-full.json",
+      "mirror/metadata/releases.json",
+      "releases.json"
+    ],
+    "attempts": 1
+  }
+]

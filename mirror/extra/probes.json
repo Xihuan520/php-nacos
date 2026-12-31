@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-31T17:54:38.184766+00:00",
+  "endpoints": {
+    "comments": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "deployments": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "environments": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "security-advisories": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "projects?state=all": {
+      "status": 404,
+      "count": null,
+      "message": "gh: Not Found (HTTP 404)\n",
+      "gh_exit": 1
+    },
+    "packages?package_type=container": {
+      "status": 404,
+      "count": null,
+      "message": "gh: Not Found (HTTP 404)\n",
+      "gh_exit": 1
+    },
+    "actions/workflows": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "actions/runs": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "forks": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "labels": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "milestones": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "pulls?state=all": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    },
+    "issues?state=all": {
+      "status": 200,
+      "count": null,
+      "message": null,
+      "gh_exit": 0
+    }
+  },
+  "repository_flags": {
+    "has_issues": false,
+    "has_wiki": true,
+    "has_discussions": false,
+    "has_pages": false,
+    "has_projects": true,
+    "archived": false,
+    "disabled": false,
+    "fork": true,
+    "open_issues_count": 0,
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "subscribers_count": 0,
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  "parent": {
+    "full_name": "neatlife/php-nacos",
+    "html_url": "https://github.com/neatlife/php-nacos",
+    "default_branch": "master",
+    "fork": false,
+    "archived": false,
+    "pushed_at": "2022-06-02T03:11:30Z"
+  },
+  "source": {
+    "full_name": "neatlife/php-nacos",
+    "html_url": "https://github.com/neatlife/php-nacos",
+    "default_branch": "master",
+    "fork": false,
+    "archived": false,
+    "pushed_at": "2022-06-02T03:11:30Z"
+  },
+  "previous_best_effort_notes": {
+    "commit_comments": 0,
+    "security_advisories": [],
+    "deployments": 0,
+    "environments": {
+      "total_count": 0,
+      "environments": []
+    },
+    "classic_projects": "REST /projects 返回 404；网页 /projects 显示 Open 0 / Closed 0（见 MIRROR.md 复核记录）",
+    "projects_v2": "GraphQL projectsV2 需 read:project scope；网页项目页已确认 Open 0 / Closed 0，实际无项目",
+    "packages": "REST /packages 404，上游未发布 Packages",
+    "wiki": "上游 .wiki.git 探测结果见 git_sync.sh 日志（存在则已同步，404 则无可迁内容）",
+    "discussions": {
+      "count": 0,
+      "note": "上游 has_discussions=false 时一般为 0"
+    }
+  }
+}

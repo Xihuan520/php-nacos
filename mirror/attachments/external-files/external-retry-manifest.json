@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-31T17:55:51Z",
+  "retried": 2,
+  "recovered": 0,
+  "still_failed": 2,
+  "recovered_by": {},
+  "attachments": [
+    {
+      "url": "docs/img/nacos-mug-1.jpg",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'docs/img/nacos-mug-1.jpg'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "docs/img/nacos-mug-2.jpg",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'docs/img/nacos-mug-2.jpg'",
+      "attempts": 2,
+      "status": null
+    }
+  ]
+}

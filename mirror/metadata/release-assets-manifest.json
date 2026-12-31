@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-31T17:53:42.382944+00:00",
+  "releases": 1,
+  "assets": [
+    {
+      "tag": "v2.0.5",
+      "name": "mirror-source-v2.0.5.tar.gz",
+      "action": "source",
+      "sha256": "f9bbd360c565ff4eed76911f5f45cd65345f702f8272f05d00c60a3e5962387f"
+    }
+  ],
+  "pypi": []
+}

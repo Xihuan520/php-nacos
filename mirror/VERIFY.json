@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-31T17:56:03.327588+00:00",
+  "git": {
+    "local_count": 21,
+    "remote_count": 21,
+    "mismatches": [],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": []
+  },
+  "release_assets": {
+    "local_count": 5,
+    "remote_count": 5,
+    "size_mismatches": [],
+    "missing_remote": []
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 21 refs:\n2ada93fb45efb0a2c9e45084687bcc2fa3af89ca refs/heads/master\nb186b290dff0f20e85ef9ca66fa1810e3a19e36f refs/heads/nacos-2.0\n13241db3ce72ee23bb5a5281324f5b9650f7e90c refs/tags/v0.0.1\n5b27747a4f3e714cf34369464d3d9319bd8a1d8c refs/tags/v0.0.10\nc5e1fb082b3b308016ee667429f8d8de03fc0bb4 refs/tags/v0.0.11\n41902f3169d9c5fa3a7f58a5d0a8bdb1fb7499cc refs/tags/v0.0.12\nc529e6114d9ebdb1adbab882556ab6133f86f4c5 refs/tags/v0.0.2\ne5d4a9038d06e8ac666a784968ff8db0399a17bb refs/tags/v0.0.3\n2938462560e6d85673cbeec1c2d6e86bb145fd66 refs/tags/v0.0.4\na48066ec5f02b93ee288b9f88dd2d379028d8cb3 refs/tags/v0.0.5\n42d5ae63cee4dcc60879a9f3d3cdda831162b0cb refs/tags/v0.0.6\n7f448acf85c0e22623f12139834aae32cd2541ae refs/tags/v0.0.7\n87ba859f3c0a8e72d3e1a4931a7d795b1fb6360a refs/tags/v0.0.8\n60c56634b9eaf5fb77944da5d0da7616caf53003 refs/tags/v0.0.9\n729eae99d3b4ecc831b7f91f1f9e7b66a783aa9f refs/tags/v1.0.0\na7200f85450185c21b2db092bc619c8fc1e2e960 refs/tags/v1.0.1\ncfdba5da3c0f13828f4d3737429761977cafe08d refs/tags/v1.0.2\n287b60291133f40b5415d172566b08ca25f0faed refs/tags/v2.0.1\na2e9ac3817b650044a32d520b00e2587c88fa887 refs/tags/v2.0.2\n01f4d384789b849c255ac7c9988e8a9533c4a984 refs/tags/v2.0.3\n2ada93fb45efb0a2c9e45084687bcc2fa3af89ca refs/tags/v2.0.5\nThe bundle records a complete history.\n/home/user/php-nacos-mirror-20270101/archive/20270101-015453/php-nacos-all-refs-20270101-015453.bundle is okay"
+  },
+  "ok": true
+}

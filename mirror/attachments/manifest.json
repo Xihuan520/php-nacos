@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-31T17:55:40.340648+00:00",
+  "source_files_scanned": 221,
+  "urls_total": 673,
+  "candidate_attachments": 1,
+  "downloaded_or_cached": 0,
+  "failed": 1,
+  "bytes": 0,
+  "attachments": [
+    {
+      "url": "https://api.github.com/repos/bufanyun/php-nacos/releases/68409204/assets",
+      "url_sha1_16": "8cc86e1ecec79e67",
+      "classification": "github-attachment",
+      "sources": [
+        "mirror/metadata/releases-full.json",
+        "mirror/metadata/releases.json",
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/8cc86e1ecec79e67-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T17:55:39.849140+00:00",
+      "error": "HTTP 403: Forbidden"
+    }
+  ]
+}
